@@ -33,4 +33,4 @@ We reserve the right to make changes to this Privacy Policy. Changes take effect
 If you have any questions or comments about this Privacy Policy, please contact us:
 - Email: [support@ashink.example.com](mailto:support@ashink.example.com)
 
-Last updated: [insert date].
+Last updated: 22.01.2025.
