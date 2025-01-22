@@ -1,1 +1,1 @@
-Welcome to the Test-Pinterest-to-Tg wiki!
+Welcome to the Ash.ink Scheduler!
