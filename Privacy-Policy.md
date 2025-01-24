@@ -29,8 +29,4 @@ You have the right to:
 ## 7. Changes to the Privacy Policy
 We reserve the right to make changes to this Privacy Policy. Changes take effect upon their publication on this page. We recommend regularly checking the Policy for updates.
 
-## 8. Contact Information
-If you have any questions or comments about this Privacy Policy, please contact us:
-- Email: [support@ashink.example.com](mailto:support@ashink.example.com)
-
 Last updated: 22.01.2025.
